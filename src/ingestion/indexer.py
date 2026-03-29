@@ -4,7 +4,9 @@ from llama_index.vector_stores.chroma import ChromaVectorStore
 from llama_index.embeddings.huggingface import HuggingFaceEmbedding
 from llama_index.core import Settings
 
-from pdf_loader import load_pdf
+from pathlib import Path
+
+from pdf_loader import load_pdf, load_txt
 
 CHROMA_PATH = "storage/chroma_db"
 COLLECTION_NAME = "board_games"
@@ -30,7 +32,8 @@ def index_game(pdf_path: str, game_name: str) -> None:
     Safe to re-run: skips chunks that are already indexed.
     """
     print(f"Loading chunks for '{game_name}' from {pdf_path}...")
-    chunks = load_pdf(pdf_path, game_name)
+    ext = Path(pdf_path).suffix.lower()
+    chunks = load_txt(pdf_path, game_name) if ext == ".txt" else load_pdf(pdf_path, game_name)
     print(f"  {len(chunks)} chunks loaded.")
 
     # Convert chunks to LlamaIndex Document objects
@@ -84,7 +87,7 @@ def load_index() -> VectorStoreIndex:
 if __name__ == "__main__":
     import sys
 
-    pdf_path = sys.argv[1] if len(sys.argv) > 1 else "data/processed/catan-rules.pdf"
+    path = sys.argv[1] if len(sys.argv) > 1 else "data/processed/catan-rules.txt"
     game_name = sys.argv[2] if len(sys.argv) > 2 else "Catan"
 
-    index_game(pdf_path, game_name)
+    index_game(path, game_name)
