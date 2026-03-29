@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# API keys
+.env
+
+# ChromaDB (vector store — rebuilt by running indexer.py)
+storage/
+
+# HuggingFace model cache
+.cache/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+anthropic
+llama-index
+llama-index-vector-stores-chroma
+llama-index-embeddings-huggingface
+chromadb
+pdfplumber
+python-dotenv

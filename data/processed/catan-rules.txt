@@ -1,0 +1,447 @@
+# CATAN --- Complete Game Rules (RAG Reference Document)
+
+Designer: Klaus Teuber Players: 3--4 (5--6 with expansion) Goal: First
+player to reach 10 victory points (VPs) on their turn wins.
+
+------------------------------------------------------------------------
+
+## OBJECTIVE
+
+The first player to reach 10 victory points (VPs) on their turn wins the
+game. VPs are earned by building settlements, cities, and collecting
+bonus tiles and development cards.
+
+Ways to earn Victory Points: - Settlement: 1 VP each - City: 2 VPs
+each - Longest Route bonus tile: 2 VPs - Largest Army bonus tile: 2
+VPs - Victory Point development card: 1 VP each
+
+------------------------------------------------------------------------
+
+## COMPONENTS
+
+The game includes 6 sea frame pieces that form the coastline border of
+the island.
+
+There are 19 terrain hexes: 3 hills (produce brick), 4 forests (produce
+wood), 4 pastures (produce wool), 4 fields (produce wheat), 3 mountains
+(produce ore), and 1 desert (produces nothing).
+
+There are 18 number discs: 1x number 2, 2x number 3, 2x number 4, 2x
+number 5, 2x number 6, 2x number 8, 2x number 9, 2x number 10, 2x number
+11, 1x number 12.
+
+There are 2 bonus victory point (VP) tiles: Longest Route and Largest
+Army.
+
+There are 95 resource cards: 19 brick, 19 wood, 19 wool, 19 wheat, 19
+ore.
+
+There are 25 development cards: 14 Knight, 2 Monopoly, 2 Road Building,
+2 Invention, 5 Victory Point.
+
+Player pieces per color (4 colors): 5 settlements, 4 cities, 15 roads.
+
+Other components: 2 dice, 1 robber (gray pawn), 2 card trays, 4 player
+aid cards.
+
+------------------------------------------------------------------------
+
+## TERRAIN TYPES AND RESOURCES
+
+-   Forests produce wood
+-   Hills produce brick
+-   Pastures produce wool
+-   Mountains produce ore
+-   Fields produce wheat
+-   The desert produces nothing
+
+------------------------------------------------------------------------
+
+## SETUP --- FIXED (Recommended for First Game)
+
+Step 1 --- Assemble the Frame: Match the numbers at the puzzle piece
+ends of the sea frame pieces to assemble the coast of Catan.
+
+Step 2 --- Place the Hexes and Number Discs: Place the terrain hexes and
+number discs inside the frame as shown in the rulebook diagram.
+
+Step 3 --- Create the Supply: - Sort the resource cards by type and
+place them in five faceup stacks in the card trays. - Shuffle the
+development cards and place them in a facedown stack in the remaining
+empty card tray slot. - Place the Longest Route and Largest Army tiles
+near the game board.
+
+Step 4 --- Place the Robber and Player Pieces: - Place the robber on the
+desert hex. - Each player selects a color and takes the roads and
+buildings (settlements and cities) in that color along with a player
+aid. - In a 3-player game, do not use the white pieces. - Place 2
+starting settlements and roads for each player as shown in the rulebook
+diagram.
+
+Step 5 --- Collect Your Starting Resources: Each player takes the
+resource cards from the supply that match the hexes adjacent to their
+second settlement. Keep these cards hidden in your hand.
+
+Step 6 --- Choose the First Player: Each player rolls the dice. The
+player with the highest roll is the first player.
+
+------------------------------------------------------------------------
+
+## SETUP --- VARIABLE (Advanced)
+
+Step 1 --- Assemble the Frame: Shuffle and connect the puzzle piece ends
+of the sea frame pieces to assemble the coast of Catan.
+
+Step 2 --- Place the Hexes: Randomly place the hexes face up inside the
+frame.
+
+Step 3 --- Place the Number Discs: Arrange the discs face down in A-B-C
+order. Starting in any corner of the board, place the number discs on
+the hexes counterclockwise, skipping the desert. Then turn them over so
+the number side is face up.
+
+Step 4 --- Place the Robber: Place the robber on the desert hex.
+
+Step 5 --- Create the Supply: Sort the resource cards by type and place
+them in five faceup stacks in the card trays. Shuffle the development
+cards and place them in a facedown stack in the remaining empty card
+tray slot. Place the Longest Route and Largest Army tiles near the game
+board.
+
+Step 6 --- Choose the First Player: Each player rolls the dice. The
+player with the highest roll is the first player. Then each player
+selects a color and takes the roads, buildings (settlements and cities),
+and player aid in that color.
+
+Step 7 --- Place Your Starting Pieces:
+
+Round 1: The first player places 1 settlement on an empty intersection
+of their choice. Then they place 1 road on an empty edge next to that
+settlement. The next player to the left does the same until all players
+have 1 settlement and 1 road on the board. Important: When placing a
+settlement, stay at least two edges away from all other settlements.
+
+Round 2: Starting with the last player and going in reverse order, each
+player places 1 settlement on an empty intersection of their choice and
+their second road on an empty adjacent edge. The same distance rule
+applies --- stay at least two edges away from all other settlements.
+
+Step 8 --- Collect Your Starting Resources: Each player takes 1 matching
+resource card from the supply for each hex adjacent to their second
+settlement. Keep these resource cards hidden in your hand.
+
+Example: If a player's second settlement is adjacent to a forest, a
+mountain, and a pasture, they receive 1 wood, 1 ore, and 1 wool.
+
+------------------------------------------------------------------------
+
+## TURN OVERVIEW
+
+CATAN is played over a series of turns, starting with the first player
+and moving clockwise around the table. A turn consists of two phases in
+this order:
+
+1.  Production Phase
+2.  Action Phase
+
+Once you have finished the Action Phase, if you have not won, pass the
+dice to the player on your left. They begin their turn with the
+Production Phase.
+
+------------------------------------------------------------------------
+
+## PRODUCTION PHASE
+
+### Play a Development Card (Optional)
+
+If you have development cards, you may play one of them before rolling
+the dice. See the Development Cards section for details.
+
+### Roll Dice
+
+Roll both dice and add them together. This total determines which hexes
+produce resources this turn.
+
+### Collect Resources
+
+Hexes with a number disc matching the dice roll produce this turn.
+
+-   Each player with a settlement on a producing hex receives 1 resource
+    card of the corresponding type from the supply.
+-   If a player has 2 or 3 settlements on that hex, they receive 1
+    resource card for each settlement.
+-   A player receives 2 resource cards for each of their cities on that
+    hex.
+-   If there are not enough resource cards in the supply to fulfill
+    everyone's production, then no one receives any of that resource.
+    However, if only one player is affected, give that player as many of
+    those resource cards as remain in the supply.
+
+Example: The White player rolls an 8. Blue has a settlement on the
+mountain hex with the number 8 disc, so Blue receives 1 ore resource
+card. Orange receives 2 ore for their city on that hex.
+
+### Resolve a 7
+
+When you roll a 7, hexes do not produce any resources. Instead, two
+things happen:
+
+Step 1 --- Discard Resources: Each player who has more than 7 resource
+cards must choose half (rounded down) of their resource cards and return
+them to the supply.
+
+Example: White has 9 resource cards in hand. When a 7 is rolled, they
+must discard 4 cards.
+
+Step 2 --- Activate the Robber: You must move the robber to a new hex.
+Steal 1 random resource card from a player who has a building on that
+hex. If multiple players have buildings on the new hex, you choose one
+player to rob.
+
+Important: A hex with the robber does NOT produce resources when its
+number is rolled.
+
+Example: Orange rolls a 7. They move the robber to the pasture hex with
+a red settlement and a blue city. Orange chooses to steal a card from
+Blue and takes a random card without looking.
+
+------------------------------------------------------------------------
+
+## ACTION PHASE
+
+You may take actions in this phase as often as you like and in any
+order, as long as you have the resources to do so.
+
+------------------------------------------------------------------------
+
+## TRADING
+
+You may trade freely with other players and the supply to get the
+resources you need to build. During your turn, other players may only
+trade with you, not with each other or with the supply.
+
+There are three types of trades:
+
+### Trade with Other Players
+
+To trade with other players, announce which resource(s) you want and
+which resource(s) you are willing to trade. Other players may accept
+your proposal, make counteroffers, or make their own proposals.
+
+Important: You may not give away cards in any way, which includes
+trading matching resource cards. For example, trying to trade 3 ore for
+1 ore is not allowed.
+
+Example: It is Blue's turn, and they want 1 wheat. Orange will trade 1
+wheat and wants 1 wool in return. Blue agrees and the players exchange
+cards. White also wants to trade for 1 wool, but Blue no longer has any.
+White may not trade with Orange because it is not Orange's turn.
+
+### General Trade with the Supply (4:1)
+
+To trade with the supply, put 4 of the same resource cards into the
+supply and take 1 card of a different resource from the supply.
+
+Example: It is Blue's turn. They choose to trade 4 wood for 1 ore.
+
+### Port Trade with the Supply (3:1 or 2:1)
+
+If you have a building on a 3:1 port, you may put 3 of the same resource
+cards into the supply and take 1 card of a different resource from the
+supply.
+
+If you have a building on a 2:1 port, you may put 2 of the resource
+cards shown on the port into the supply and take 1 card of a different
+resource from the supply.
+
+Example: White wants 1 ore. On their turn, they may not trade 2 wheat
+for 1 ore because they do not have a building on the 2:1 wheat port.
+However, they may trade 3 wood for 1 ore because they have a settlement
+built on a 3:1 port.
+
+------------------------------------------------------------------------
+
+## BUILDING
+
+Roads, buildings (settlements and cities), and development cards each
+have different costs. During your turn, you may spend resources to place
+roads and buildings on the board, as well as to take development cards
+from the supply. To do so, simply return the required resource cards
+from your hand to the supply.
+
+------------------------------------------------------------------------
+
+## BUILDING COSTS
+
+-   Road costs: 1 Brick + 1 Wood. Roads are worth 0 VPs.
+-   Settlement costs: 1 Brick + 1 Wood + 1 Wool + 1 Wheat. Settlements
+    are worth 1 VP each.
+-   City costs: 2 Wheat + 3 Ore. Cities are worth 2 VPs each.
+-   Development Card costs: 1 Ore + 1 Wool + 1 Wheat. VPs vary depending
+    on card type.
+
+------------------------------------------------------------------------
+
+## ROADS
+
+Roads are worth 0 VPs. Roads are placed on empty hex edges. A new road
+must connect to one of your existing roads or buildings. You may not
+build a road starting on the other side of an opponent's building.
+
+Example: Blue may place a road on any of the edges with a check mark.
+They may not place a road on the edge with an "X" because they may not
+build on the other side of Orange's settlement.
+
+------------------------------------------------------------------------
+
+## LONGEST ROUTE
+
+The Longest Route bonus tile is worth 2 VPs.
+
+The first player to have 5 continuous roads in play receives this tile.
+If another player has more continuous roads in play, they immediately
+receive this tile.
+
+If a player's route is broken (for example, by an opponent building a
+settlement in the middle of their route), and they no longer meet the
+requirements for the Longest Route, the tile is returned to the supply.
+It remains in the supply until a single player has the longest
+continuous route of at least 5 roads. That player immediately receives
+the bonus tile and the 2 VPs.
+
+Example: Red has a continuous route of 7 roads and the Longest Route
+tile. White has a continuous route of 6 roads. On White's turn, they
+build a settlement at the intersection shown, breaking Red's route into
+a four-segment route and a three-segment route. Since White now has the
+longest route, they receive the tile and the 2 VPs.
+
+------------------------------------------------------------------------
+
+## SETTLEMENTS
+
+Settlements are worth 1 VP each. Cost: 1 Brick + 1 Wood + 1 Wool + 1
+Wheat.
+
+Settlements are placed on empty intersections. A new settlement must
+follow the Distance Rule and must connect to at least one of your
+existing roads. You have 5 settlement pieces. To continue building more
+settlements, you must first upgrade one to a city.
+
+The Distance Rule: When placing a settlement, stay at least two edges
+away from ALL other buildings.
+
+Example: Orange may place a settlement on the intersections with a check
+mark.
+
+------------------------------------------------------------------------
+
+## CITIES
+
+Cities are worth 2 VPs each. Cost: 2 Wheat + 3 Ore.
+
+Cities always replace settlements. To build a city, remove one of your
+settlements from the board, return it to your player area, and place
+your city where the settlement was located. You have 4 cities and may
+not build more.
+
+------------------------------------------------------------------------
+
+## DEVELOPMENT CARDS
+
+Cost: 1 Ore + 1 Wool + 1 Wheat.
+
+When you build a development card, draw the top card of the deck.
+Development cards stay hidden until used. They do not count toward the
+number of cards in your hand when a 7 is rolled, and the robber may not
+steal them.
+
+You may play 1 development card during your turn by placing it face up
+in your player area. It may not be a card you built this turn. You may
+play a development card before rolling dice or at any time during the
+Action Phase.
+
+Development cards never go back into the supply. If the supply runs out,
+you may not build any more cards.
+
+You may not trade or give away development cards.
+
+------------------------------------------------------------------------
+
+## DEVELOPMENT CARD TYPES
+
+### Knight (14 cards in deck)
+
+When you play a Knight card, you must "Activate the Robber" --- move the
+robber to a new hex and steal 1 random resource card from a player who
+has a building on that hex.
+
+### Invention (2 cards in deck)
+
+When you play this card, take any 2 resource cards from the supply. Add
+them to your hand. They may be 2 of the same resource or 2 different
+resources.
+
+### Monopoly (2 cards in deck)
+
+When you play this card, announce one type of resource. Each player must
+give you all their resource cards of that type. You may only request one
+type of resource when you play this card, regardless of how many cards
+you receive.
+
+### Road Building (2 cards in deck)
+
+When you play this card, build 2 roads at no cost (without spending any
+resource cards).
+
+### Victory Point (5 cards in deck)
+
+Reveal all your Victory Point cards, including any built this turn, if
+you can reach the number of VPs needed to win. Otherwise, you must keep
+Victory Point cards hidden in your player area.
+
+------------------------------------------------------------------------
+
+## LARGEST ARMY
+
+The Largest Army bonus tile is worth 2 VPs.
+
+The first player to have 3 Knight cards in play receives this tile. If
+another player has more Knight cards in play, they immediately receive
+this tile.
+
+------------------------------------------------------------------------
+
+## RULES FOR PLAYING DEVELOPMENT CARDS
+
+-   You may not play a development card on the turn you bought it.
+-   Only 1 development card may be played per turn.
+-   A development card may be played before rolling dice or during the
+    Action Phase.
+-   Victory Point card exception: You may play multiple VP cards (even
+    on the turn you buy them) in order to win the game.
+
+------------------------------------------------------------------------
+
+## WINNING THE GAME
+
+If you have 10 or more VPs at any point during your turn, the game ends
+immediately and you are the winner. Turn over any number of Victory
+Point cards, including ones built this turn, to show that you have
+reached 10 VPs.
+
+Example: Blue ends the game on their turn with 10 VPs --- 2 cities (4
+VPs) + 3 settlements (3 VPs) + Longest Route tile (2 VPs) + 1 Victory
+Point card (1 VP) = 10 VPs. Victory! Red finished with 8 VPs. Orange
+also finished with 8 VPs. White finished with 6 VPs.
+
+------------------------------------------------------------------------
+
+## TURN QUICK REFERENCE
+
+Production Phase: - Play a development card (optional) - Roll dice -
+Collect resources or resolve a 7
+
+Action Phase (any order, all optional): - Trade (with players, supply
+4:1, or ports 3:1 / 2:1) - Build roads, settlements, cities, and
+development cards - Play a development card (if you did not play one
+before the dice roll)
