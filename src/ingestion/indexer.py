@@ -1,3 +1,4 @@
+import sys
 import chromadb
 from llama_index.core import VectorStoreIndex, Document, StorageContext
 from llama_index.vector_stores.chroma import ChromaVectorStore
@@ -6,9 +7,12 @@ from llama_index.core import Settings
 
 from pathlib import Path
 
-from pdf_loader import load_pdf, load_txt
+sys.path.insert(0, str(Path(__file__).parent.parent.parent))
 
-CHROMA_PATH = "storage/chroma_db"
+from src.ingestion.pdf_loader import load_pdf, load_txt
+
+PROJECT_ROOT = Path(__file__).parent.parent.parent
+CHROMA_PATH = str(PROJECT_ROOT / "storage" / "chroma_db")
 COLLECTION_NAME = "board_games"
 
 

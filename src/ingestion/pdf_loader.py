@@ -29,7 +29,7 @@ def extract_text_from_txt(txt_path: str) -> list[dict]:
 
 
 def chunk_pages(pages: list[dict], game_name: str, source_file: str,
-                chunk_size: int = 500, overlap: int = 50) -> list[dict]:
+                chunk_size: int = 150, overlap: int = 20) -> list[dict]:
     """
     Split page texts into chunks of ~chunk_size words with overlap.
     Each chunk has metadata: game_name, source_file, page_number, chunk_index.
@@ -58,18 +58,47 @@ def chunk_pages(pages: list[dict], game_name: str, source_file: str,
     return chunks
 
 
+def chunk_by_sections(text: str, game_name: str, source_file: str) -> list[dict]:
+    """
+    Split text on markdown ## headers. Each section becomes one chunk.
+    Falls back to chunk_pages if no headers are found.
+    """
+    import re
+    parts = re.split(r'(?=^## )', text, flags=re.MULTILINE)
+    parts = [p.strip() for p in parts if p.strip()]
+
+    if len(parts) <= 1:
+        # No headers found — fall back to fixed-size chunking
+        return chunk_pages([{"page_number": 1, "text": text}], game_name, source_file)
+
+    chunks = []
+    for i, section in enumerate(parts):
+        # Use first line as section title for display
+        title = section.splitlines()[0].lstrip("#").strip()
+        chunks.append({
+            "text": section,
+            "metadata": {
+                "game_name": game_name,
+                "source_file": source_file,
+                "section": title,
+                "chunk_index": i,
+            },
+        })
+    return chunks
+
+
 def load_pdf(pdf_path: str, game_name: str) -> list[dict]:
-    """PDF -> chunks."""
+    """PDF -> fixed-size chunks."""
     source_file = Path(pdf_path).name
     pages = extract_text_from_pdf(pdf_path)
     return chunk_pages(pages, game_name, source_file)
 
 
 def load_txt(txt_path: str, game_name: str) -> list[dict]:
-    """Plain-text file -> chunks."""
+    """Plain-text file -> section chunks (or fixed-size if no headers)."""
     source_file = Path(txt_path).name
-    pages = extract_text_from_txt(txt_path)
-    return chunk_pages(pages, game_name, source_file)
+    text = Path(txt_path).read_text(encoding="utf-8").strip()
+    return chunk_by_sections(text, game_name, source_file)
 
 
 if __name__ == "__main__":
@@ -82,6 +111,6 @@ if __name__ == "__main__":
     chunks = load_txt(path, game_name) if ext == ".txt" else load_pdf(path, game_name)
 
     print(f"Total chunks: {len(chunks)}")
-    print(f"\n--- Chunk 0 preview ---")
-    print(chunks[0]["text"][:300])
-    print(f"\nMetadata: {chunks[0]['metadata']}")
+    for c in chunks:
+        section = c["metadata"].get("section", f"chunk {c['metadata']['chunk_index']}")
+        print(f"  [{c['metadata']['chunk_index']}] {section} ({len(c['text'].split())} words)")
