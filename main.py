@@ -1,4 +1,5 @@
 import sys
+import msvcrt
 import chromadb
 from pathlib import Path
 
@@ -22,6 +23,19 @@ def list_games() -> list[str]:
         return []
 
 
+def _draw_menu(games: list[str], selected: int, first_draw: bool) -> None:
+    lines = len(games) + 2  # header + games + hint
+    if not first_draw:
+        sys.stdout.write(f"\033[{lines}A")  # move cursor up
+
+    sys.stdout.write("\033[2K  Select a game:\n")
+    for i, g in enumerate(games):
+        prefix = " ► " if i == selected else "   "
+        sys.stdout.write(f"\033[2K{prefix}{g}\n")
+    sys.stdout.write("\033[2K  ↑↓ to move, Enter to confirm\n")
+    sys.stdout.flush()
+
+
 def select_game() -> str | None:
     games = list_games()
 
@@ -31,25 +45,31 @@ def select_game() -> str | None:
         print("No games indexed yet. Add rulebooks first.")
         return None
 
-    print("Select a game:\n")
-    for i, g in enumerate(games, 1):
-        print(f"  {i}. {g}")
+    selected = 0
+    _draw_menu(games, selected, first_draw=True)
 
-    print()
     while True:
-        try:
-            raw = input("Enter number: ").strip()
-        except (EOFError, KeyboardInterrupt):
-            return None
+        key = msvcrt.getch()
 
-        if raw.isdigit() and 1 <= int(raw) <= len(games):
-            return games[int(raw) - 1]
+        if key == b'\xe0':  # arrow key prefix
+            key2 = msvcrt.getch()
+            if key2 == b'H':  # up
+                selected = (selected - 1) % len(games)
+            elif key2 == b'P':  # down
+                selected = (selected + 1) % len(games)
+            _draw_menu(games, selected, first_draw=False)
 
-        print(f"Please enter a number between 1 and {len(games)}.")
+        elif key == b'\r':  # Enter
+            print()
+            return games[selected]
+
+        elif key in (b'q', b'\x03'):  # q or Ctrl+C
+            print("\nBye!")
+            sys.exit(0)
 
 
 def chat(game: str) -> None:
-    print(f"\n--- {game} ---")
+    print(f"--- {game} ---")
     print('Ask anything about the rules. Type "back" to change game or "quit" to exit.\n')
 
     while True:
@@ -67,6 +87,7 @@ def chat(game: str) -> None:
             sys.exit(0)
 
         if question.lower() == "back":
+            print()
             return
 
         print()
