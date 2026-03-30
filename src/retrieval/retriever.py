@@ -20,22 +20,19 @@ def retrieve(query: str, game_name: str = None, top_k: int = 8) -> list[dict]:
         List of dicts with 'text' and 'metadata' keys.
     """
     index = load_index()
-    retriever = index.as_retriever(similarity_top_k=top_k)
 
+    filters = None
+    if game_name:
+        from llama_index.core.vector_stores import ExactMatchFilter, MetadataFilters
+        filters = MetadataFilters(filters=[ExactMatchFilter(key="game_name", value=game_name)])
+
+    retriever = index.as_retriever(similarity_top_k=top_k, filters=filters)
     nodes = retriever.retrieve(query)
 
-    results = []
-    for node in nodes:
-        metadata = node.metadata
-        if game_name and metadata.get("game_name") != game_name:
-            continue
-        results.append({
-            "text": node.get_content(),
-            "metadata": metadata,
-            "score": node.score,
-        })
-
-    return results
+    return [
+        {"text": node.get_content(), "metadata": node.metadata, "score": node.score}
+        for node in nodes
+    ]
 
 
 if __name__ == "__main__":
